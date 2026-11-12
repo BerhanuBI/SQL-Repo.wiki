@@ -1,0 +1,2 @@
+Welcome to the SQL-Repo wiki!
+SQL structured query language is the language used to retrieve data from the database. There are four groups of SQL Language. DDL Data Definition Language, DML Data Manipulation Language, TCL Transaction Control Language, DQL data query language, DCL Data Control Language.
